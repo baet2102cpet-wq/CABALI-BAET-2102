@@ -2,7 +2,7 @@
 # BAET 2102
 # EVEN NUMBERS FILTER
 
-numbers = [12, 7, 9, 4, 15, 22, 31, 18, 6, 11]
+numbers = [14, 5, 8, 17, 23, 30, 42, 19, 10, 13]
 even_numbers = []
 
 for number in numbers:
